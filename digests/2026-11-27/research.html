@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>AI Labs Research Digest — Week of Nov 23, 2026</title></head>
+<body style="margin:0;padding:24px;background:#ffffff;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#1a1a1a;line-height:1.55;">
+<div style="max-width:680px;margin:0 auto;">
+<h1 style="font-size:24px;margin:0 0 4px;">AI Labs Research Digest</h1>
+<p style="margin:0 0 18px;color:#666;font-size:14px;">Week of Nov 23, 2026 (Nov 20 – Nov 27)</p>
+<p style="margin:0 0 24px;">Here's what the major AI labs published this week.</p>
+
+<h2 style="font-size:19px;border-bottom:2px solid #d97757;padding-bottom:4px;margin:26px 0 12px;">Anthropic</h2>
+<p style="margin:0 0 2px;"><strong><a href="https://www.anthropic.com/research/working-with-ai" style="color:#1a5fb4;text-decoration:none;">Working with AI</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 23, 2026 · Economics</p>
+<p style="margin:0 0 18px;">Anthropic interviewed people at 58 companies that use Claude about how AI is changing their work. Interviewees described few layoffs but reduced hiring. They said the most valuable uses of AI often came from reorganizing roles and workplaces around it, not from dropping it into existing workflows.</p>
+
+<p style="margin:0 0 2px;"><strong><a href="https://www.anthropic.com/research/migrating-api-to-rust" style="color:#1a5fb4;text-decoration:none;">Migrating our Messages API to Rust</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 25, 2026 · Engineering</p>
+<p style="margin:0 0 18px;">An engineering write-up on how Anthropic moved the Messages API, the core endpoint behind Claude, from Python to Rust. It's a systems post rather than ML research, but it's the only other item Anthropic published this week.</p>
+
+<h2 style="font-size:19px;border-bottom:2px solid #10a37f;padding-bottom:4px;margin:26px 0 12px;">OpenAI</h2>
+<p style="margin:0 0 2px;"><strong><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="color:#1a5fb4;text-decoration:none;">GPT-6 models demonstrate intrinsic protein-design capabilities</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 24, 2026 · Research</p>
+<p style="margin:0 0 18px;">OpenAI reports that general-purpose GPT-6 models can design protein structures and sequences using only reasoning and code, without a specialized protein model. Wet-lab tests found evidence of binding across five targets. That puts a general LLM into territory usually held by dedicated tools like structure predictors and diffusion-based designers.</p>
+
+<p style="margin:0 0 2px;"><strong><a href="https://openai.com/index/perplexity-and-intelligence" style="color:#1a5fb4;text-decoration:none;">Perplexity and Intelligence</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 22, 2026 · Research</p>
+<p style="margin:0 0 18px;">This essay argues that perplexity, the classic measure of how well a model predicts text, is still a useful yardstick for progress in AI. OpenAI suggests it could give developers a shared, less gameable way to evaluate emerging capabilities alongside task benchmarks.</p>
+
+<p style="margin:0 0 2px;"><strong><a href="https://openai.com/index/combatting-adversarial-distillation" style="color:#1a5fb4;text-decoration:none;">Combatting adversarial distillation</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 20, 2026 · Safety</p>
+<p style="margin:0 0 18px;">OpenAI describes its layered defense against adversarial distillation, where others query a model at scale to copy its capabilities into their own. The approach combines model training, safeguards, detection and enforcement.</p>
+
+<h2 style="font-size:19px;border-bottom:2px solid #4285f4;padding-bottom:4px;margin:26px 0 12px;">Google DeepMind</h2>
+<p style="margin:0 0 2px;"><strong><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" style="color:#1a5fb4;text-decoration:none;">Finding faster quantum algorithms with agents and formal verification</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 23, 2026 · Research</p>
+<p style="margin:0 0 18px;">DeepMind used teams of AI agents, checked by formal verification, to improve quantum algorithms for simulating fusion and chemistry problems. Pairing agents with machine-checked proofs means the speedups they find come with guarantees, which builds on DeepMind's recent AlphaProof work.</p>
+
+<p style="margin:0 0 2px;"><strong><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" style="color:#1a5fb4;text-decoration:none;">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 24, 2026 · Science</p>
+<p style="margin:0 0 18px;">Mass Spec Skills is a set of agent skills for Google Antigravity that helps scientists interpret tandem mass spectra and work out which molecules produced them. It's an applied science tool, aimed at one of the slower manual steps in analytical chemistry.</p>
+
+<h2 style="font-size:19px;border-bottom:2px solid #34a853;padding-bottom:4px;margin:26px 0 12px;">Google Research</h2>
+<p style="margin:0 0 2px;"><strong><a href="https://research.google/blog/supercharging-transformer-residual-connections/" style="color:#1a5fb4;text-decoration:none;">Supercharging transformer residual connections (DeepCrossAttention)</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 23, 2026 · Axiotis &amp; Fu</p>
+<p style="margin:0 0 18px;">DeepCrossAttention (DCA) replaces the fixed sum in transformer residual connections with learnable, input-dependent weights and depth-wise cross-attention, so each layer can choose which earlier layers to draw on. On C4 and LM1B it matched standard transformer quality in up to 5× fewer training steps. On LM1B it hit the same perplexity with 30 layers instead of 42, for under 0.2% extra parameters. (<a href="https://arxiv.org/abs/2502.06785" style="color:#1a5fb4;">paper</a>, ICML 2025)</p>
+
+<h2 style="font-size:19px;border-bottom:2px solid #888;padding-bottom:4px;margin:26px 0 12px;">Other Labs</h2>
+<p style="margin:0 0 2px;"><strong><a href="https://arxiv.org/abs/2611.34934" style="color:#1a5fb4;text-decoration:none;">Attack Policy Selection can Mislead Monitor Evaluators</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 25, 2026 · Griffin, Makins, Cooper Stickland, Abate et al.</p>
+<p style="margin:0 0 18px;">The authors test a former production OpenAI safety monitor against attack transcripts from different red-teaming methods. The monitor's measured miss rate swung from 0.5% to 20.8% depending only on how hard one method was optimized, and from 6.4% to 23% across methods. The takeaway is that monitor evaluations can badly overstate safety if the attack policy is weak.</p>
+
+<p style="margin:0 0 2px;"><strong><a href="https://arxiv.org/abs/2611.27104" style="color:#1a5fb4;text-decoration:none;">Reliable Behavior Discovery via False Discovery Rate Control</a></strong></p>
+<p style="margin:0 0 4px;color:#888;font-size:13px;">Nov 20, 2026 · Madras, Wang, Andreetto, Burke et al.</p>
+<p style="margin:0 0 18px;">This paper treats searching a generative model for behavior patterns as a multiple-hypothesis-testing problem. Its method, DISCO, provably controls the false discovery rate, so reported behaviors are statistically trustworthy. It finds more real behaviors than earlier eBH-based methods while keeping false alarms in check.</p>
+
+<p style="margin:26px 0 0;font-size:13px;color:#888;">Coverage note: there were no Meta AI hits this week. Product launches, customer stories and policy posts are left out, including OpenAI's Shirudo runtime with Cisco and its Codex customer stories. Google Research's "Verifiable Social Reasoning for LLM Assistants" (Nov 25) is also out, because no summary was available. As last week, arXiv was dominated by third-party papers that cite lab models, including several follow-ups to OpenAI-produced math proofs; those aren't counted as lab research. Other Labs entries come from arXiv, and affiliations are listed only where the source states them.</p>
+<p style="margin:20px 0 4px;">Have a great weekend!</p>
+<p style="margin:0;color:#666;">Your Weekly AI Research Digest</p>
+</div>
+</body>
+</html>
